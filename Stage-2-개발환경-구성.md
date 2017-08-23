@@ -38,12 +38,26 @@ $ ./configure
 
 $ bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package 
 
-빌드합니다.
+설정에 따라 yes/no 선택합니다.
 
-<img width="1440" alt="2017-08-23 4 31 03" src="https://user-images.githubusercontent.com/30612084/29603861-a93c81c0-8820-11e7-9bac-8806da0e8af0.png">
+<img width="1440" alt="2017-08-23 4 44 05" src="https://user-images.githubusercontent.com/30612084/29605165-e0056380-8824-11e7-858c-8f76510172eb.png">
 
-빌드 중 입니다... [3313/3768]
 
+빌드합니다. 
+<img width="1440" alt="2017-08-23 4 45 58" src="https://user-images.githubusercontent.com/30612084/29605225-12962bae-8825-11e7-889a-02cf00a699c6.png">
+
+
+<pip 이용한 패킹>	
+$ bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
+
+
+<pip 이용한 다운로드>
+sudo pip2(파이썬3이면 pip3) install /tmp/tensorflow_pkg/ 한다음에 tab키 쳐주시면 자동으로 뜨는데 그리고 엔터 눌러주세요.
+
+
+성공적인 설치...!
+
+<img width="1440" alt="2017-08-23 5 07 37" src="https://user-images.githubusercontent.com/30612084/29605375-95b44d04-8825-11e7-83b2-3bf0dc5892d7.png">
 
 
 
