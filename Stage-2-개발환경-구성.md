@@ -7,6 +7,7 @@ virtualenv 혹은 "native" pip 혹은 Docker
 
 
 <python 설치하기>
+
 1.Homebrew 설치하기
 
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"를 터미널에 붙여넣는다.
