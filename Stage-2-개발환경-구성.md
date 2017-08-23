@@ -60,7 +60,8 @@ interpreter에 tensorflow 밑 python파일 적용
 
 
 # 동작 테스트(Mac OSX)
-내용
+<img width="1440" alt="2017-08-23 2 21 34" src="https://user-images.githubusercontent.com/30612084/29600020-6668c708-880e-11e7-87d5-2c11af20f812.png">
+
 
 # Window
 요구사항
