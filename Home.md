@@ -53,5 +53,10 @@ print(result)
 // 다 끝났으면 세션을 닫아줍니다.
 sess.close()
 
-
 총 라인수 : 
+![Alt Text1](./img/pre1)
+h
+![Alt Text2](./img/pre2)
+f
+![Alt Text3](./img/pre3)
+f
