@@ -47,6 +47,10 @@ $ bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
 
 빌드합니다.
 
+<img width="1440" alt="2017-08-23 4 31 03" src="https://user-images.githubusercontent.com/30612084/29603861-a93c81c0-8820-11e7-9bac-8806da0e8af0.png">
+
+빌드 중 입니다... [3313/3768]
+
 
 
 
