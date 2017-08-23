@@ -34,7 +34,7 @@ y를 입력하면 다음 그림과 같이 설치가 진행된다.
 ![pre5](https://user-images.githubusercontent.com/28051014/29598068-9917398a-8801-11e7-987e-d46ef45bf230.png)
 
 # 동작 테스트(Window)
-
+![pre6](https://user-images.githubusercontent.com/28051014/29599634-197c15fa-880c-11e7-9253-94bd1b2ce0d8.png)
 
 
 
