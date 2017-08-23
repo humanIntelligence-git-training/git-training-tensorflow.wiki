@@ -6,7 +6,7 @@
 
 # 사용법
 
-1. graph를 조립하는 구성단계를 갖습니다.작업(op)들을 반환될 데이터(tensor)를 고려하여 구성합니다.
+### 1. graph를 조립하는 구성단계를 갖습니다.작업(op)들을 반환될 데이터(tensor)를 고려하여 구성합니다.
 
 import tensorflow as tf
 
@@ -17,7 +17,8 @@ matrix2 = tf.constant([[2.],[2.]])
 
 product = tf.matmul(matrix1, matrix2)
 
-2. graph의 op를 실행시키는 실행단계를 갖습니다.
+### 2. graph의 op를 실행시키는 실행단계를 갖습니다.
+
 그래프는 연산을 표현해 놓은 것이기 때문에 session상에서 실행시켜야 합니다.
 
 import tensorflow as tf
