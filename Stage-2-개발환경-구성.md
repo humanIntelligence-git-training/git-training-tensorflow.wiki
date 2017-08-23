@@ -1,11 +1,4 @@
 # Mac OSX
-요구사항
-
-python
-
-virtualenv 혹은 "native" pip 혹은 Docker
-
-
 
 <Homebrew 설치 및 업그레이드>
 
