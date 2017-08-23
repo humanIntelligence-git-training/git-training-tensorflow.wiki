@@ -8,33 +8,31 @@
 
 ### 1. graph를 조립하는 구성단계를 갖습니다.작업(op)들을 반환될 데이터(tensor)를 고려하여 구성합니다.
 
-import tensorflow as tf
+    import tensorflow as tf
 
-//이 연산자는 기본 그래프의 노드로 추가됩니다.
+    //이 연산자는 기본 그래프의 노드로 추가됩니다.
 
-matrix1 = tf.constant([[3., 3.]])
+    matrix1 = tf.constant([[3., 3.]])
 
-matrix2 = tf.constant([[2.],[2.]])
+    matrix2 = tf.constant([[2.],[2.]])
 
-product = tf.matmul(matrix1, matrix2)
+    product = tf.matmul(matrix1, matrix2)
 
 ### 2. graph의 op를 실행시키는 실행단계를 갖습니다.
 
 그래프는 연산을 표현해 놓은 것이기 때문에 session상에서 실행시켜야 합니다.
 
-import tensorflow as tf
+    import tensorflow as tf
 
-sess = tf.Session()
+    sess = tf.Session()
  
-result = sess.run(product)
+    result = sess.run(product)
 
-print(result)
+    print(result)
+    // 다 끝났으면 세션을 닫아줍니다.
+    sess.close()
 
  ==> [[ 12.]]
-
-// 다 끝났으면 세션을 닫아줍니다.
-
-sess.close()
 
 # 총 라인 수
 ![pre1](https://user-images.githubusercontent.com/28051014/29596179-fcf65d9c-87f6-11e7-8dab-9d5f7b353285.jpg)
