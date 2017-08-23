@@ -54,9 +54,9 @@ print(result)
 sess.close()
 
 총 라인수 : 
-![Alt Text1](./img/pre1)
+![Alt Text1](./img/pre1.jpg)
 h
-![Alt Text2](./img/pre2)
+![Alt Text2](./img/pre2.png)
 f
-![Alt Text3](./img/pre3)
+![Alt Text3](./img/pre3.png)
 f
