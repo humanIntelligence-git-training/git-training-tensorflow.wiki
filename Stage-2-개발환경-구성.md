@@ -7,7 +7,7 @@
 # Window
 요구사항
 
-3.5 이상의 Python(링크: https://www.python.org/downloads/release/python-362/ (Python 3.6.2))
+3.5 Python(링크: https://www.python.org/downloads/release/python-352/)
 
 아나콘다(링크: https://www.continuum.io/downloads)
 
