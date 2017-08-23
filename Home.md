@@ -13,6 +13,7 @@ import tensorflow as tf
 //이 연산자는 기본 그래프의 노드로 추가됩니다.
 
 matrix1 = tf.constant([[3., 3.]])
+
 matrix2 = tf.constant([[2.],[2.]])
 
 product = tf.matmul(matrix1, matrix2)
@@ -26,10 +27,13 @@ import tensorflow as tf
 sess = tf.Session()
  
 result = sess.run(product)
+
 print(result)
+
  ==> [[ 12.]]
 
 // 다 끝났으면 세션을 닫아줍니다.
+
 sess.close()
 
 # 총 라인 수
