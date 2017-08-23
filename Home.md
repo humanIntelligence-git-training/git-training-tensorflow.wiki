@@ -34,10 +34,10 @@
 
  ==> [[ 12.]]
 
-# 총 라인 수
+# 프로젝트 폴더 구성
 ![pre1](https://user-images.githubusercontent.com/28051014/29596179-fcf65d9c-87f6-11e7-8dab-9d5f7b353285.jpg)
 
-# 프로젝트 폴더 구성
+# 총 라인 수
 ![pre2](https://user-images.githubusercontent.com/28051014/29596186-07912502-87f7-11e7-8236-78a3743a6aa5.png)
 
 # 내부 폴더 구조
