@@ -6,46 +6,48 @@ python
 virtualenv 혹은 "native" pip 혹은 Docker
 
 
-<python 설치하기>
 
-1.Homebrew 설치하기
+<Homebrew 설치 및 업그레이드>
 
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"를 터미널에 붙여넣는다.
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-2.$brew install python
+혹은 이미 설치되어있는 경우 최신버전으로 업그레이드하기 위해
+
+$ brew update
+
+$ brew upgrade 를 터미널에 붙여넣는다.
+
+
+
+<python 설치>
+
+$brew install python
+
+
+<java 설치>
+
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html에 들어가 Mac OSX버전으로 다운로드받는다.
+
+<bazel 설치>
+
+$ brew install bazel
 
 
 <Tensorflow 설치>
 
-virtualenv, "native" pip, Docker
+$ git clone https://github.com/tensorflow/tensorflow
 
-세 개의 메커니즘 중 하나를 선택해 tensorflow를 설치한다.
+<빌드 설정>
 
--Docker를 이용한 설치법
+$ cd tensorflow
 
-1.https://docs.docker.com/engine/installation/ 에 들어가 Mac OSX 버전으로 Docker설치
+$ ./configure
 
-2.TensorFlow binary image를 포함한 Docker를 실행하기위해 터미널에 다음을 입력한다.
+$ bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package 
 
-$ docker run -it -p hostPort:containerPort TensorFlowImage 
-
-$ docker run -it gcr.io/tensorflow/tensorflow bash
-
-$ docker run -it -p 8888:8888 gcr.io/tensorflow/tensorflow
+빌드합니다.
 
 
-<Tensorflow 설치 유효 확인>
-
-1.TensorFlow programs이 동작할 수 있는 환경이 되었는지 확인
-
-2.TensorFlow programs 동작
-
-
-<environment 준비>
-
-1.터미널 실행
-
-2.$ docker run -it gcr.io/tensorflow/tensorflow bash 입력
 
 
 <개발 IDE 설치 (PyCharm)>
