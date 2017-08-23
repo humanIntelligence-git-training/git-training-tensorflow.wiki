@@ -20,6 +20,6 @@
 <img width="1680" alt="2017-08-23 5 27 31" src="https://user-images.githubusercontent.com/26464475/29606303-cddba864-8828-11e7-9687-8ec9191f7992.png">
 
 
-# Bugfix: import `vector_diffeomixture` lib in
+# Fix for spectogram shape calculation
 
-<img width="1680" alt="2017-08-23 5 27 40" src="https://user-images.githubusercontent.com/26464475/29606331-e61416aa-8828-11e7-9f4d-2b5be91eaf34.png">
+<img width="1680" alt="2017-08-23 5 43 41" src="https://user-images.githubusercontent.com/26464475/29606941-aa4472da-882a-11e7-80ca-af512fecf5fe.png">
