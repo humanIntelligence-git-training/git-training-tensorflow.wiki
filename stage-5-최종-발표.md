@@ -64,7 +64,11 @@ False로 초기설정된 flag를 만들어 False면 Message를 출력하지않�
 빌드해봅니다.
 <img width="1440" alt="2017-08-24 3 42 42" src="https://user-images.githubusercontent.com/30612084/29652975-ee313c54-88e2-11e7-92bb-75834fb4b799.png">
 
-실행시 prefix가 그대로 출력되는 것으로 보아 내가 사용자용 tensorflow를 빌드했거나 코드자체의 오류로 인해 실패한것으로 추정
+**결과**
+
+<img width="768" alt="2017-08-24 5 30 37" src="https://user-images.githubusercontent.com/30612084/29657326-2e1710c8-88f2-11e7-8801-2f539bcdeab2.png">
+pull request 올림
+
 
 # #Issue 12235
 
