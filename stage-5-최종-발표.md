@@ -13,6 +13,38 @@ Mac OSX/Linux를 위한 개발 환경 구축 링크 = https://www.tensorflow.org
 
 # #Issue 12473
 
+이슈내용
+
+y = tf.scatter_nd_add(x, indice, pred)
+
+grad = tf.gradients(y, [W,b])
+
+이런식으로 scatter에 대해서 tf.gradients() 함수를 사용했을 때 None을 반환할 수 있음
+
+이를 고쳐서 만약 이럴때 예외를 던지면 어떨까??
+
+<최종 결과>
+열심히 내용도 보고 열심히 찾아보고 한 결과,
+
+아래 코드에서 생겨나는 try except 코드는 
+
+ys(텐서 or 텐서 리스트)에서 한개씩 뽑아낸 데이터연산에 맞는 그래프를 찾지 못했을때 되는 함수이며,
+
+결국 그래프를 찾지 못했을 때 LookupError 예외를 발생 시킨다.
+
+<img width="581" alt="2017-08-24 4 51 46" src="https://user-images.githubusercontent.com/26464475/29655734-f17815cc-88ec-11e7-8359-6ab126c285ab.png">
+
+따라서 tf.gradients()를 사용했을 때 None을 반환시키는 경우에 나타나는 예외가 아니었다.
+
+따라서 코드를 수정해보았다.
+
+<img width="405" alt="2017-08-24 4 51 13" src="https://user-images.githubusercontent.com/26464475/29655963-bab51b42-88ed-11e7-97a6-46a6bcc0828d.png">
+
+위에 코드를 아래와 같이 고쳤다.
+
+<img width="406" alt="2017-08-24 4 51 18" src="https://user-images.githubusercontent.com/26464475/29655984-cce060a6-88ed-11e7-91b4-a9e8e6421904.png">
+
+지금 빨리 빌드를 하고 커밋을 해봐야한다.
 
 # #Issue 12537
 
