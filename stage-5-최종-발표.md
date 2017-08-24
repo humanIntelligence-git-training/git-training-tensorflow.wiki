@@ -44,7 +44,7 @@ ys(텐서 or 텐서 리스트)에서 한개씩 뽑아낸 데이터연산에 맞�
 
 <img width="406" alt="2017-08-24 4 51 18" src="https://user-images.githubusercontent.com/26464475/29655984-cce060a6-88ed-11e7-91b4-a9e8e6421904.png">
 
-그리고 full-request 했다. 만약 통과하면 이슈올린 사람한테 코멘트를 달려고 한다.
+그리고 pull-request 했다. 만약 통과하면 이슈올린 사람한테 코멘트를 달려고 한다.
 
 <img width="1063" alt="2017-08-24 5 27 26" src="https://user-images.githubusercontent.com/26464475/29657156-bf33f9d2-88f1-11e7-8205-dba3f291db80.png">
 
