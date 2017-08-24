@@ -38,5 +38,5 @@ Issue를 해결하여 closed시켰음.
 ![pre19](https://user-images.githubusercontent.com/28051014/29655186-14f4a404-88eb-11e7-8f0b-c7a97aa1b4b2.png)
 Issue를 제기한 사람의 수정 제안에 따라 코드를 수정 후 commit하였음.
 
-![pre21](https://user-images.githubusercontent.com/28051014/29655127-d94c500a-88ea-11e7-9bae-5e67513a56a7.PNG)
-수정한 코드의 테스트를 위해 ubuntu를 가상 머신 위에 올린 뒤 빌드를 진행하고 있다. 정상 작동이 확인되면 pull request를 보낼 예정.
+![pre23](https://user-images.githubusercontent.com/28051014/29655833-40988d8a-88ed-11e7-9bb3-453c189a07e8.png)
+commit & push한 branch를 원본 tensorflow에 pull request하고 결과를 기다리고 있다.
