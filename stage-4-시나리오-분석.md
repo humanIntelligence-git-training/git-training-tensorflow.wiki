@@ -108,3 +108,7 @@ saturate_cast()가 Tensor 뿐 아니라 SparseTensor에서도 작동할 수 있�
 
 ![pre17](https://user-images.githubusercontent.com/28051014/29651143-1e2f110a-88da-11e7-9399-f52ca2f00044.png)
 모든 to_<데이터타입>() 함수들에 대해, mode 패러미터값을 추가하고 주석으로 간단한 설명을 작성하였다. 또, mode 미설정시 default value를 unsafe로 두어, 기존에 to_<데이터타입>()함수를 사용한 프로그램에서도 동일하게 작동하도록 하였다.
+
+![pre18](https://user-images.githubusercontent.com/28051014/29651896-ef87c17c-88dd-11e7-9268-2fb28f1d5c26.PNG)
+이후 수정한 내용이 정상 작동하는지 확인하기 위해 리눅스 기반으로 다시 개발 환경을 구축하고 있다.
+
