@@ -47,7 +47,20 @@ ys(텐서 or 텐서 리스트)에서 한개씩 뽑아낸 데이터연산에 맞�
 지금 빨리 빌드를 하고 커밋을 해봐야한다.
 
 # #Issue 12537
+<timestamp>: I tensorflow/core/kernels/logging_ops.cc:79]와 같은 prefix가 나타나지 않도록 
 
+parameter를 추가해주든지 flag를 만들어달라고 요구하십니다.
+
+tensorflow documentation에 tf.Print를 검색해보고 Print가 포함된 소스코드 분석 
+
+False로 초기설정된 flag를 만들어 False면 Message를 출력하지않고 True면  Message를 출력하도록 소스코드 수정
+
+<img width="589" alt="2017-08-24 3 07 45" src="https://user-images.githubusercontent.com/30612084/29652387-2b94b65a-88e0-11e7-86f3-0c8b461404f7.png">
+
+빌드해봅니다.
+<img width="1440" alt="2017-08-24 3 42 42" src="https://user-images.githubusercontent.com/30612084/29652975-ee313c54-88e2-11e7-92bb-75834fb4b799.png">
+
+실행시 prefix가 그대로 출력되는 것으로 보아 내가 사용자용 tensorflow를 빌드했거나 코드자체의 오류로 인해 실패한것으로 추정
 
 # #Issue 12235
 
