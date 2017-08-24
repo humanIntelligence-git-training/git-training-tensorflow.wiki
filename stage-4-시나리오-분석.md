@@ -19,3 +19,21 @@ tf.gradients() 를 사용했을 때 None을 반환할 수 있음
 safe한 typecast쪽도 지원하도록 수정할수는 없는지?
 
 **시나리오 분석:**
+
+![pre10](https://user-images.githubusercontent.com/28051014/29647073-195a7560-88c2-11e7-9d1c-e8b4c69bc2c0.png)
+
+**해결방안:**
+
+tf.cast() 대신 tf.saturate_cast()를 사용하면 overflow가 일어나는 값에 대해 최대값, underflow가 일어나는 값에 대해 최솟값으로 safe하게 casting할 수 있다.
+
+cast()를 사용했을 때
+
+![pre11](https://user-images.githubusercontent.com/28051014/29647132-8d50db08-88c2-11e7-9fa3-cad8688dd43f.png)
+
+![pre12](https://user-images.githubusercontent.com/28051014/29647137-92a6ae98-88c2-11e7-99aa-cb67c513695d.png)
+
+saturate_cast()를 사용했을 때
+
+![pre13](https://user-images.githubusercontent.com/28051014/29647143-a2f90d54-88c2-11e7-9124-5b192a097df4.png)
+
+![pre14](https://user-images.githubusercontent.com/28051014/29647151-ab3ff7c0-88c2-11e7-9611-f4f9683b62e4.png)
