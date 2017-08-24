@@ -26,7 +26,7 @@ tf.gradients() 를 사용했을 때 None을 반환할 수 있음
 
 <img width="799" alt="2017-08-24 12 10 14" src="https://user-images.githubusercontent.com/30612084/29647706-9080e05e-88c5-11e7-9246-72c34c8ea220.png">
 
-질문자는 scipy.optimize.anneal 방식과 scipy.optimize.basinhopping 방식을 LBFGS방식으로 통합할 수 있는지를 물어보는것같다.
+질문자는 scipy.optimize.anneal 방식과 scipy.optimize.basinhopping 방식을 wrap해 tensorflowf의 함수를 최소화하고 LBFGS방식으로 통합할 수 있는지를 물어보는것같다.
 
 
 scipy.optimize 란 최적화 및 루트찾기다.
