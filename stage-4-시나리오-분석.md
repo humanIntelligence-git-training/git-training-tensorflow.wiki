@@ -159,6 +159,9 @@ saturate_cast()를 사용했을 때
 이후 해당 issue에 대한 답변을 게시하였다.
 ![pre15](https://user-images.githubusercontent.com/28051014/29650538-98e8b508-88d6-11e7-8982-94df677c61b5.png)
 
+![pre20](https://user-images.githubusercontent.com/28051014/29653098-6894d67c-88e3-11e7-81ac-c8b0e2bb439a.png)
+이후 게시한 답변으로 issue가 해결되었고, issue는 closed되었다.
+
 또, issue를 제기한 사람의 의견에 따라 to_xxx() 함수에서 패러미터 옵션을 주어, 경우에 따라 saturate_cast()를 호출할 수 있게 수정하고자 하는 계획을 세웠다.
 
 ![pre16](https://user-images.githubusercontent.com/28051014/29651128-006c6564-88da-11e7-8a0c-75b37d1a64de.png)
