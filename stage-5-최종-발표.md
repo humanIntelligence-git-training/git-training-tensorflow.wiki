@@ -13,7 +13,7 @@ Mac OSX/Linux를 위한 개발 환경 구축 링크 = https://www.tensorflow.org
 
 # #Issue 12473
 
-이슈내용
+**이슈내용**
 
 y = tf.scatter_nd_add(x, indice, pred)
 
