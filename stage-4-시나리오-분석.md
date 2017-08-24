@@ -97,3 +97,14 @@ saturate_cast()를 사용했을 때
 ![pre13](https://user-images.githubusercontent.com/28051014/29647143-a2f90d54-88c2-11e7-9124-5b192a097df4.png)
 
 ![pre14](https://user-images.githubusercontent.com/28051014/29647151-ab3ff7c0-88c2-11e7-9611-f4f9683b62e4.png)
+
+이후 해당 issue에 대한 답변을 게시하였다.
+![pre15](https://user-images.githubusercontent.com/28051014/29650538-98e8b508-88d6-11e7-8982-94df677c61b5.png)
+
+또, issue를 제기한 사람의 의견에 따라 to_xxx() 함수에서 패러미터 옵션을 주어, 경우에 따라 saturate_cast()를 호출할 수 있게 수정하고자 하는 계획을 세웠다.
+
+![pre16](https://user-images.githubusercontent.com/28051014/29651128-006c6564-88da-11e7-8a0c-75b37d1a64de.png)
+saturate_cast()가 Tensor 뿐 아니라 SparseTensor에서도 작동할 수 있도록 변경했고, 이에 따라 주석 내용을 약간 수정하였다.
+
+![pre17](https://user-images.githubusercontent.com/28051014/29651143-1e2f110a-88da-11e7-9399-f52ca2f00044.png)
+모든 to_<데이터타입>() 함수들에 대해, mode 패러미터값을 추가하고 주석으로 간단한 설명을 작성하였다. 또, mode 미설정시 default value를 unsafe로 두어, 기존에 to_<데이터타입>()함수를 사용한 프로그램에서도 동일하게 작동하도록 하였다.
