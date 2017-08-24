@@ -92,7 +92,7 @@ scipy.optimize.basinhopping 방식 이란
 
 
 
-#Issue 12537
+## #Issue 12537
 
 Printing lines without logging prefix using tf.Print()
 <img width="847" alt="2017-08-24 3 19 12" src="https://user-images.githubusercontent.com/30612084/29652312-db1a52ac-88df-11e7-9b75-1b431fce5568.png">
