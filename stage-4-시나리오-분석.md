@@ -53,7 +53,8 @@ scipy.optimize.basinhopping 방식 이란
 (d) 종료 될 때까지 반복한다.
 
 시나리오 분석
-<img width="1440" alt="2017-08-24 12 32 02" src="https://user-images.githubusercontent.com/30612084/29648479-576d7bde-88c9-11e7-99f8-38f7d78f533f.png">
+
+<img width="580" alt="2017-08-24 12 32 02" src="https://user-images.githubusercontent.com/30612084/29648518-934f90ec-88c9-11e7-8362-d9accdcf4c0c.png">
 
 
 
