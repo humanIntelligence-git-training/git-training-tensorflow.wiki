@@ -21,7 +21,43 @@ tf.gradients() 를 사용했을 때 None을 반환할 수 있음
 어떻게 될 지 아직 모르겠지만 이 것을 열심히 해봐야겠다.
 
 
-# Issue
+******이슈내용
+
+<img width="799" alt="2017-08-24 12 10 14" src="https://user-images.githubusercontent.com/30612084/29647706-9080e05e-88c5-11e7-9246-72c34c8ea220.png">
+
+질문자는 scipy.optimize.anneal 방식과 scipy.optimize.basinhopping 방식을 LBFGS방식으로 통합할 수 있는지를 물어보는것같다.
+
+
+scipy.optimize 란 최적화 및 루트찾기다.
+
+여기서 중요하게 다루고 있는 minimize는 스칼라 변수 하나를 최소화하는 문제인데
+
+그 방법 중 하나가 LBFGS 이다.
+
+제한된 메모리 양을 사용해 BFGS 알고리즘을 근사화하는 준뉴튼 방식(함수 로컬 최대, 최소값 찾는 알고리즘)의 최적화 알고리즘이다.
+
+
+이 사람이 말하는 scipy.optimize.anneal 방식은 더이상 사용되지 않고 대신 scipy.optimize.basinhopping 방식을 이용해 함수의 최소값을 찾는다.
+
+
+scipy.optimize.basinhopping 방식 이란
+
+
+(a) 임의의 점 집합에 대해 목적 함수를 평가하고, 
+
+(b) 무작위 추출 평가 기준을 통과시키는 대상을 유지하고,
+
+(c) 평가 기준을 강화하고, 
+
+(d) 종료 될 때까지 반복한다.
+
+
+<img width="799" alt="2017-08-24 12 10 14" src="https://user-images.githubusercontent.com/30612084/29648279-4244d366-88c8-11e7-9b96-be4ce9492ebf.png">
+
+
+
+
+
 
 # Issue 12235
 
