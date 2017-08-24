@@ -22,7 +22,7 @@ tf.gradients() 를 사용했을 때 None을 반환할 수 있음
 
 #Issue 11294
 
-***이슈내용***
+**이슈내용**
 
 <img width="799" alt="2017-08-24 12 10 14" src="https://user-images.githubusercontent.com/30612084/29647706-9080e05e-88c5-11e7-9246-72c34c8ea220.png">
 
