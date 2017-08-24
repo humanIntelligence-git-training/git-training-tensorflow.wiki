@@ -32,7 +32,7 @@ x가 일반적인 DenseTensor라면, 바꾸려는 데이터타입과 현재 데�
 
 **해결:**
 
-tf.cast() 대신 tf.saturate_cast()를 사용하면 overflow가 일어나는 값에 대해 최대값, underflow가 일어나는 값에 대해 최솟값으로 safe하게 casting할 수 있다.
+tf.cast() 대신 tf.saturate_cast()[16/02/11 추가됨]를 사용하면 overflow가 일어나는 값에 대해 최대값, underflow가 일어나는 값에 대해 최솟값으로 safe하게 casting할 수 있다.
 
 cast()를 사용했을 때
 
