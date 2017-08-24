@@ -1,4 +1,4 @@
-# Issue 12473
+# # Issue 12473
 
 **이슈 내용**
 
@@ -54,7 +54,7 @@ xs는 편미분 하는 텐서 혹은 텐서들의 리스트들이다.
 물론 완전히 다 하기에는 시간이 좀 부족할 수도... 
 
 
-# Issue 11294
+# # Issue 11294
 
 **이슈내용**
 
@@ -92,7 +92,7 @@ scipy.optimize.basinhopping 방식 이란
 
 
 
-## #Issue 12537
+# #Issue 12537
 
 Printing lines without logging prefix using tf.Print()
 <img width="847" alt="2017-08-24 3 19 12" src="https://user-images.githubusercontent.com/30612084/29652312-db1a52ac-88df-11e7-9b75-1b431fce5568.png">
@@ -109,12 +109,12 @@ False로 초기설정된 flag를 만들어 False면 Message를 출력하지않�
 
 <img width="589" alt="2017-08-24 3 07 45" src="https://user-images.githubusercontent.com/30612084/29652387-2b94b65a-88e0-11e7-86f3-0c8b461404f7.png">
 
-
+빌드합니다.
  
 
 
 
-# Issue 12235
+# # Issue 12235
 
 **이슈 내용:**
 
